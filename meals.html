@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meals &amp; Menus — Rasoi Community Kitchen</title>
+  <meta name="description" content="See what's cooking at Rasoi this week. Free community meals served daily in Delhi — lunch and dinner, no registration, no questions asked.">
+  <meta name="theme-color" content="#FAF5EE">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="index.html" aria-label="Rasoi home">
+        <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true" focusable="false">
+          <circle cx="22" cy="22" r="18.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="22" cy="22" r="13" fill="none" stroke="currentColor" stroke-width="1"/>
+          <path d="M14 24c0-4.4 3.6-8 8-8s8 3.6 8 8" fill="none" stroke="#D95C6A" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M12 28h20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M22 11v3" stroke="#F0B429" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <div class="brand-name">
+          <span class="brand-wordmark">RAS<span class="brand-o">O</span>I</span>
+          <span class="brand-tagline">Community Kitchen</span>
+        </div>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-controls="nav-links" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="how.html">How It Works</a>
+        <a class="nav-link" href="meals.html" aria-current="page">Meals &amp; Menus</a>
+        <a class="nav-link" href="rescue.html">Food Rescue</a>
+        <a class="nav-link" href="volunteer.html">Volunteer</a>
+        <a class="nav-link" href="impact.html">Impact</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+        <a class="btn btn--primary nav-cta" href="meals.html">Eat with us</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <div>
+          <p class="eyebrow"><span>The menu</span></p>
+          <h1>Come hungry. <span class="hl">Leave full.</span></h1>
+          <p class="lead">A hot, balanced meal served with respect. No sign-up, no token, no questions &mdash; just walk in when the table is set.</p>
+        </div>
+        <div class="page-hero-aside">
+          <div class="hero-note">
+            <strong>Every day, two seatings</strong>
+            Lunch: 12:30 &ndash; 2:00 PM<br>
+            Dinner: 7:30 &ndash; 9:00 PM<br>
+            All three kitchens.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="weekly-heading">
+      <div class="container">
+        <div class="section-head section-head--row">
+          <div>
+            <p class="eyebrow section-kicker"><span>This week at the table</span></p>
+            <h2 class="section-title" id="weekly-heading">The weekly <span class="hl">menu board.</span></h2>
+            <p class="section-lead">A familiar, vegetarian-first menu that changes with what&rsquo;s fresh and what we rescue. Every thali comes with roti, rice, salad and fruit.</p>
+          </div>
+          <div class="menu-filter" aria-label="Filter by day" role="tablist">
+            <button class="filter-pill is-active" data-filter-day="all" role="tab" aria-selected="true">All week</button>
+            <button class="filter-pill" data-filter-day="mon" role="tab" aria-selected="false">Mon</button>
+            <button class="filter-pill" data-filter-day="tue" role="tab" aria-selected="false">Tue</button>
+            <button class="filter-pill" data-filter-day="wed" role="tab" aria-selected="false">Wed</button>
+            <button class="filter-pill" data-filter-day="thu" role="tab" aria-selected="false">Thu</button>
+            <button class="filter-pill" data-filter-day="fri" role="tab" aria-selected="false">Fri</button>
+            <button class="filter-pill" data-filter-day="sat" role="tab" aria-selected="false">Sat</button>
+            <button class="filter-pill" data-filter-day="sun" role="tab" aria-selected="false">Sun</button>
+          </div>
+        </div>
+
+        <div class="week-board">
+          <div class="week-row week-row--head" aria-hidden="true">
+            <div class="wr-day">Day</div>
+            <div class="wr-lunch">Lunch</div>
+            <div class="wr-dinner">Dinner</div>
+            <div class="wr-note">Note</div>
+          </div>
+          <div class="week-row" data-menu-day="mon" data-day="mon">
+            <div class="wr-day"><span class="day-label">Monday <span class="day-abbr">Mon</span></span></div>
+            <div class="wr-lunch"><span class="meal-name">Rajma Chawal</span><span class="meal-desc">kidney beans, steamed rice, onion salad</span></div>
+            <div class="wr-dinner"><span class="meal-name">Mix Dal &amp; Aloo Matar</span><span class="meal-desc">tawa roti, pickle</span></div>
+            <div class="wr-note"><span class="tag tag--karela">Comfort classic</span></div>
+          </div>
+          <div class="week-row" data-menu-day="tue" data-day="tue">
+            <div class="wr-day"><span class="day-label">Tuesday <span class="day-abbr">Tue</span></span></div>
+            <div class="wr-lunch"><span class="meal-name">Chole &amp; Pulao</span><span class="meal-desc">chickpeas, vegetable pulao, raita</span></div>
+            <div class="wr-dinner"><span class="meal-name">Lauki Chana Dal</span><span class="meal-desc">roti, jeera rice</span></div>
+            <div class="wr-note"><span class="tag">Protein rich</span></div>
+          </div>
+          <div class="week-row" data-menu-day="wed" data-day="wed">
+            <div class="wr-day"><span class="day-label">Wednesday <span class="day-abbr">Wed</span></span></div>
+            <div class="wr-lunch"><span class="meal-name">Arhar Dal &amp; Aloo Gobhi</span><span class="meal-desc">jeera rice, roti, kachumber</span></div>
+            <div class="wr-dinner"><span class="meal-name">Kadhi Pakora</span><span class="meal-desc">steamed rice, papad</span></div>
+            <div class="wr-note"><span class="tag tag--kesar">Midweek favourite</span></div>
+          </div>
+          <div class="week-row" data-menu-day="thu" data-day="thu">
+            <div class="wr-day"><span class="day-label">Thursday <span class="day-abbr">Thu</span></span></div>
+            <div class="wr-lunch"><span class="meal-name">Sabzi Pulao &amp; Dal Tadka</span><span class="meal-desc">seasonal veg, curd</span></div>
+            <div class="wr-dinner"><span class="meal-name">Baingan Bharta &amp; Roti</span><span class="meal-desc">yellow dal, rice</span></div>
+            <div class="wr-note"><span class="tag">Seasonal</span></div>
+          </div>
+          <div class="week-row" data-menu-day="fri" data-day="fri">
+            <div class="wr-day"><span class="day-label">Friday <span class="day-abbr">Fri</span></span></div>
+            <div class="wr-lunch"><span class="meal-name">Kali Dal &amp; Seasonal Sabzi</span><span class="meal-desc">roti, rice, salad</span></div>
+            <div class="wr-dinner"><span class="meal-name">Veg Khichdi</span><span class="meal-desc">ghee, pickle, curd</span></div>
+            <div class="wr-note"><span class="tag tag--karela">Light &amp; warm</span></div>
+          </div>
+          <div class="week-row" data-menu-day="sat" data-day="sat">
+            <div class="wr-day"><span class="day-label">Saturday <span class="day-abbr">Sat</span></span></div>
+            <div class="wr-lunch"><span class="meal-name">Chana Masala &amp; Poori</span><span class="meal-desc">suji halwa (festival sweet)</span></div>
+            <div class="wr-dinner"><span class="meal-name">Dal Makhani &amp; Jeera Rice</span><span class="meal-desc">roti, salad</span></div>
+            <div class="wr-note"><span class="tag tag--achar">Special thali</span></div>
+          </div>
+          <div class="week-row" data-menu-day="sun" data-day="sun">
+            <div class="wr-day"><span class="day-label">Sunday <span class="day-abbr">Sun</span></span></div>
+            <div class="wr-lunch"><span class="meal-name">Veg Biryani &amp; Raita</span><span class="meal-desc">salad, papad</span></div>
+            <div class="wr-dinner"><span class="meal-name">Paneer Sabzi &amp; Roti</span><span class="meal-desc">dal, rice, kheer</span></div>
+            <div class="wr-note"><span class="tag tag--achar">Community favourite</span></div>
+          </div>
+        </div>
+        <p class="menu-disclaimer">* Menu is a demo and may change based on rescued ingredients and seasonal availability. All meals are vegetarian by default.</p>
+      </div>
+    </section>
+
+    <section class="section section--tint" aria-labelledby="locations-heading">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow section-kicker"><span>Where to find us</span></p>
+          <h2 class="section-title" id="locations-heading">Three kitchens. <span class="hl">One welcome.</span></h2>
+          <p class="section-lead section-lead--center">Walk in during service hours. Grab a plate, find a seat, take your time. That&rsquo;s it.</p>
+        </div>
+        <div class="location-grid">
+          <article class="location-card">
+            <div class="location-photo">
+              <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=800&h=560&fit=crop&q=80&auto=format" alt="Street scene near Karol Bagh, Delhi" loading="lazy" decoding="async" width="800" height="560">
+              <span class="location-tag">Kitchen 01</span>
+            </div>
+            <div class="location-body">
+              <h3>Karol Bagh</h3>
+              <p class="location-address">Ajmal Khan Rd, near Metro Gate 3<br>Karol Bagh, New Delhi 110005</p>
+              <div class="location-hours">
+                <div class="hours-row"><span class="hours-label">Lunch</span><span class="hours-time">12:30 &ndash; 2:00 PM</span></div>
+                <div class="hours-row"><span class="hours-label">Dinner</span><span class="hours-time">7:30 &ndash; 9:00 PM</span></div>
+              </div>
+              <p class="location-note">Our first kitchen. The biggest table.</p>
+            </div>
+          </article>
+          <article class="location-card">
+            <div class="location-photo">
+              <img src="https://images.unsplash.com/photo-1587474260584-136574528ed5?w=800&h=560&fit=crop&q=80&auto=format" alt="Delhi neighbourhood street view" loading="lazy" decoding="async" width="800" height="560">
+              <span class="location-tag">Kitchen 02</span>
+            </div>
+            <div class="location-body">
+              <h3>Lajpat Nagar</h3>
+              <p class="location-address">Central Market Lane, near Vikram Hotel<br>Lajpat Nagar II, New Delhi 110024</p>
+              <div class="location-hours">
+                <div class="hours-row"><span class="hours-label">Lunch</span><span class="hours-time">12:30 &ndash; 2:00 PM</span></div>
+                <div class="hours-row"><span class="hours-label">Dinner</span><span class="hours-time">7:30 &ndash; 9:00 PM</span></div>
+              </div>
+              <p class="location-note">Busy market energy, warm evening crowd.</p>
+            </div>
+          </article>
+          <article class="location-card">
+            <div class="location-photo">
+              <img src="https://images.unsplash.com/photo-1595658658481-d53d3f999875?w=800&h=560&fit=crop&q=80&auto=format" alt="A quiet Delhi neighbourhood" loading="lazy" decoding="async" width="800" height="560">
+              <span class="location-tag">Kitchen 03</span>
+            </div>
+            <div class="location-body">
+              <h3>Rohini</h3>
+              <p class="location-address">Sector 7, near Naharpur Village Park<br>Rohini, New Delhi 110085</p>
+              <div class="location-hours">
+                <div class="hours-row"><span class="hours-label">Lunch</span><span class="hours-time">12:30 &ndash; 2:00 PM</span></div>
+                <div class="hours-row"><span class="hours-label">Dinner</span><span class="hours-time">7:30 &ndash; 9:00 PM</span></div>
+              </div>
+              <p class="location-note">Family-friendly, lots of regulars.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="welcome-heading">
+      <div class="container split split--align-center">
+        <div>
+          <p class="eyebrow section-kicker"><span>Everyone is welcome</span></p>
+          <h2 class="section-title" id="welcome-heading">No ID. No forms. <span class="hl">Just come in.</span></h2>
+          <p class="section-lead" style="margin-bottom:24px;">The table is for anyone who is hungry. Students, seniors, families, night-shift workers, people between jobs, people passing through &mdash; you don&rsquo;t need a reason.</p>
+          <p class="section-lead" style="margin-bottom:28px;">If you have a dietary need, just tell the serving volunteer. We&rsquo;ll do our best, no fuss.</p>
+          <div class="dietary-pills">
+            <span class="tag tag--karela">Vegetarian default</span>
+            <span class="tag tag--kesar">Jain option on request</span>
+            <span class="tag">Nut-free kitchen</span>
+            <span class="tag">Gluten-aware options</span>
+          </div>
+        </div>
+        <div class="welcome-card">
+          <div class="welcome-card-inner">
+            <p class="welcome-script" aria-hidden="true">swagat hai</p>
+            <h3>You don&rsquo;t have to explain.</h3>
+            <ul class="detail-list">
+              <li><svg class="marker" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 12 4 4 10-9"/></svg><span><strong>No registration.</strong> Walk in during service hours.</span></li>
+              <li><svg class="marker" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 12 4 4 10-9"/></svg><span><strong>No questions.</strong> We won&rsquo;t ask why you&rsquo;re here.</span></li>
+              <li><svg class="marker" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 12 4 4 10-9"/></svg><span><strong>No queue tokens.</strong> Take a seat when there&rsquo;s one free.</span></li>
+              <li><svg class="marker" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 12 4 4 10-9"/></svg><span><strong>Seconds are okay.</strong> If there&rsquo;s food, there&rsquo;s food.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section" aria-labelledby="thali-heading">
+      <div class="container split split--align-center">
+        <div>
+          <p class="eyebrow section-kicker"><span>What&rsquo;s in a thali</span></p>
+          <h2 class="section-title" id="thali-heading">Simple food, <span class="hl">properly balanced.</span></h2>
+          <p class="section-lead" style="margin-bottom:24px;">Every plate is built to be filling and nourishing. We keep the menu familiar so it feels like home, not a handout.</p>
+          <ul class="detail-list">
+            <li><svg class="marker" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 12 4 4 10-9"/></svg><span><strong>Protein:</strong> dal, chana, rajma, paneer or curd.</span></li>
+            <li><svg class="marker" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 12 4 4 10-9"/></svg><span><strong>Carb:</strong> roti, rice, or both &mdash; enough to fuel a day.</span></li>
+            <li><svg class="marker" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 12 4 4 10-9"/></svg><span><strong>Vegetable:</strong> seasonal sabzi based on what&rsquo;s fresh.</span></li>
+            <li><svg class="marker" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 12 4 4 10-9"/></svg><span><strong>Fresh side:</strong> salad, pickle, and a piece of fruit.</span></li>
+          </ul>
+        </div>
+        <div class="pull-quote">
+          <p>&ldquo;Nobody asks why you&rsquo;re here. They ask if you&rsquo;ve eaten.&rdquo;</p>
+          <span class="by">A regular guest, Lajpat Nagar kitchen</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" aria-labelledby="good-to-know-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow section-kicker"><span>Good to know</span></p>
+          <h2 class="section-title" id="good-to-know-heading">A few details before <span class="hl">you visit.</span></h2>
+        </div>
+        <div class="check-cols">
+          <div class="check-card">
+            <h3>At the table</h3>
+            <ul class="bullet-list">
+              <li><svg class="b g" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 12 4 4 10-9"/></svg><span>Service is first-come, with shared seating.</span></li>
+              <li><svg class="b g" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 12 4 4 10-9"/></svg><span>Kids eat with family &mdash; we&rsquo;ll help you get settled.</span></li>
+              <li><svg class="b g" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 12 4 4 10-9"/></svg><span>Takeaway is available for seniors and people who can&rsquo;t sit long.</span></li>
+              <li><svg class="b g" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 12 4 4 10-9"/></svg><span>Water is always available at the counter.</span></li>
+            </ul>
+          </div>
+          <div class="check-card">
+            <h3>Food &amp; safety</h3>
+            <ul class="bullet-list">
+              <li><svg class="b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 12 4 4 10-9"/></svg><span>The menu can change if a rescue batch changes.</span></li>
+              <li><svg class="b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 12 4 4 10-9"/></svg><span>Common allergens are written on the day board.</span></li>
+              <li><svg class="b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 12 4 4 10-9"/></svg><span>Jain-friendly option can be made on request where possible.</span></li>
+              <li><svg class="b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 12 4 4 10-9"/></svg><span>We cook the same day and never reheat yesterday&rsquo;s food.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="closing-cta">
+      <div class="container closing-cta-inner">
+        <div>
+          <p class="eyebrow section-kicker"><span>The door is open</span></p>
+          <h2>Find a seat at the <span class="hl">nearest table.</span></h2>
+          <p>Or help us set it. We always need hands in the kitchen.</p>
+        </div>
+        <div class="closing-cta-actions">
+          <a class="btn btn--primary" href="contact.html">Get directions</a>
+          <a class="btn btn--outline" href="volunteer.html">Volunteer to cook</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-name">
+            <span class="brand-wordmark">RAS<span class="brand-o">O</span>I</span>
+            <span class="brand-tagline">A Community Kitchen</span>
+          </div>
+          <p class="footer-about">A community kitchen and surplus-food rescue network in Delhi. We turn good food into shared meals &mdash; with dignity, safety, and a seat for everyone.</p>
+          <div class="footer-socials" aria-label="Social links">
+            <a class="social-link" href="https://www.instagram.com/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a class="social-link" href="https://www.facebook.com/" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 22v-8h3l1-4h-4V7.5c0-1.1.3-1.8 1.9-1.8H17V2.2c-.3 0-1.4-.2-2.7-.2C11.6 2 10 3.7 10 6.8V10H7v4h3v8h3z"/></svg></a>
+            <a class="social-link" href="https://x.com/" aria-label="X" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>The Kitchen</h4>
+          <ul class="footer-links">
+            <li><a href="how.html">How It Works</a></li>
+            <li><a href="meals.html">Meals &amp; Menus</a></li>
+            <li><a href="rescue.html">Food Rescue</a></li>
+            <li><a href="impact.html">Our Impact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Join In</h4>
+          <ul class="footer-links">
+            <li><a href="volunteer.html">Volunteer a Shift</a></li>
+            <li><a href="rescue.html#partner">Become a Partner</a></li>
+            <li><a href="contact.html">Donate Surplus Food</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Find Us</h4>
+          <ul class="footer-contact">
+            <li><strong style="color:#FFF9F1;">Karol Bagh Kitchen</strong><br>Ajmal Khan Rd, Karol Bagh<br>New Delhi, 110005</li>
+            <li><a href="tel:+911145678900">+91 11 4567 8900</a><br><a href="mailto:hello@rasoicommons.org">hello@rasoicommons.org</a></li>
+            <li>Open daily: 12:30&ndash;2:00 PM<br>&amp; 7:30&ndash;9:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-legal"><strong>Rasoi Commons is a fictional demo project.</strong> Meals, weights, partners and quotes are illustrative. Forms do not submit; no donations or payments are processed; no personal data is collected. Built as a design demo.</p>
+        <p class="footer-credit">&copy; 2026 Rasoi Commons</p>
+      </div>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
